@@ -31,6 +31,13 @@ const directors: Member[] = [
     photo: "/team/christian-lee.jpg",
     photoPos: "center 15%",
   },
+  {
+    name: "Nilay Ravula",
+    role: "Director of Education",
+    bio: "I'm a student from Richmond, Virginia and I plan on pursuing a career in mechanical engineering. A big part of my narrative through my journey has been my ambition to advance development of infrastructure to further equal opportunity and access for all, whether that is tangibly through engineering, or indirectly, such as through HealthBridge. I am excited to be apart of such an initiative, and look forward to working with others that share my same passion to leave a positive impact. Apart from my goals, I really enjoy connecting with friends and with myself through sports and academics.",
+    photo: "/team/nilay-ravula.jpg",
+    photoPos: "center 0%",
+  },
 ];
 
 const heads: Member[] = [
@@ -192,6 +199,7 @@ export default function TeamPage() {
         </div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 28 }} className="grid-2">
           <MemberCard member={directors[2]} />
+          <MemberCard member={directors[3]} />
         </div>
 
         {/* Department Heads */}
