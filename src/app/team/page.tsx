@@ -99,6 +99,13 @@ const outreach: Member[] = [
     photo: "/team/noah-shen.jpg",
     photoPos: "center 20%",
   },
+  {
+    name: "Winson Wu",
+    role: "Outreach Coordinator",
+    bio: "I'm a student from New York City with interests in STEM, design, and innovation. Outside of school, I enjoy glassblowing, drawing, and spending time with friends. I'm excited to be part of HealthBridge because I hope to help provide other students with the same opportunities that I've been fortunate enough to receive.",
+    photo: "/team/winson-wu.jpg",
+    photoPos: "center 25%",
+  },
 ];
 
 function MemberCard({ member }: { member: Member }) {
